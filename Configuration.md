@@ -26,7 +26,7 @@ The options are fairly straightforward:
 * The `address` entry is the hostname for the IRC server
 * The `port` entry is the port number for the IRC server. This is optional and defaults to `6667`.
 * The `password` entry is the password for the IRC server. This is optional and defaults to `null`.
-* The `operator_nick` entry is the nick of the telegram-irc operator bot. This bot is utilized to ensure messages are only relayed once in group chats, and therefore will need to be in every relay channel.
+* The `operator_nick` entry is the nick of the telegram-irc operator bot. This bot is utilized to ensure messages are only relayed once in group chats, and therefore will need to be in every relay channel. This is optional and defaults to `TelegramIRC`.
 
 ### Telegram
 The Telegram configuration section consists of a two sections. One section is related to the Telegram bots that will be used to relay messages. The other section is configuration for the Telegram groups that will be mapped to IRC channels.
