@@ -34,13 +34,13 @@ The guide below was tested on a Debian based Linux distribution. Installation on
 # chown -R telegramirc:telegramirc /home/telegramirc/.config/telegram-irc
 ```
 
-8. Install the systemd service and ensure the settings are correct for your environment:
+7. Install the systemd service and ensure the settings are correct for your environment:
 ```
 # cp deploy/telegram-irc.service /lib/systemd/system
 # $EDITOR /lib/systemd/system/telegram-irc.service
 ```
 
-9. Optionally enable running on boot, and start the application:
+8. Optionally enable running on boot, and start the application:
 ```
 # systemctl enable telegram-irc.service
 # systemctl start telegram-irc.service
