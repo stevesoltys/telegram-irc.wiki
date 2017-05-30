@@ -52,6 +52,6 @@ For a `bot` entry:
 * The `token` entry is the API key for the Telegram bot, which can be obtained from [BotFather](https://telegram.me/botfather).
 
 For a `channel` entry:
-* The key value should be the [Telegram chat ID](https://core.telegram.org/constructor/chat) of the group chat that you are trying to relay. By default you will need to send a message in the Telegram group, then `/whois` the operator bot to see what channel was joined. Then, you can take that channel ID and place it in an entry here. 
-* The value of an entry here should simply be the custom channel name that you would like to map the Telegram group to on IRC.
+* The key of a channel entry should be the [Telegram chat ID](https://core.telegram.org/constructor/chat) of the group chat that you are trying to relay. By default you will need to send a message in the Telegram group after starting telegram-irc, then `/whois` the operator bot to see what channel was joined. You can take that channel ID and place it in an entry here.
+* The value of a channel entry should be the custom channel name that you would like to map the Telegram group to on IRC.
 * For example, if the operator bot is in `#-1001071879676`, the key for your entry would be `-1001071879676` and the value could be `my_chat_channel`. After restarting telegram-irc with the new configuration entry, the group chat should be mapped to `#my_chat_channel` on IRC.
