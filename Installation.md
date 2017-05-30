@@ -2,9 +2,10 @@ The guide below was tested on a Debian based Linux distribution. Installation on
 
 ### Requirements
 * JDK 1.8
+* IRCd
 
 ### Installing
-1. Set up an IRC server and configure it to allow an unlimited amount of connections from the telegram-irc host address.
+1. Set up an IRCd and configure it to allow a large number of connections from the telegram-irc host address.
 
 2. Download the latest release from the [release page](https://github.com/stevesoltys/telegram-irc/releases).
 
