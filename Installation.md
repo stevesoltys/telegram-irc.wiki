@@ -17,22 +17,21 @@ The guide below was tested on a Debian based Linux distribution. Installation on
 
 4. Copy the built application JAR to the installation path of your choosing: 
 ```
-# mkdir /opt/telegram-irc
-# cp build/libs/telegram-irc-0.1.0.jar /opt/telegram-irc/telegram-irc.jar
+# cp build/libs/telegram-irc-0.1.0.jar /usr/share/java/telegram-irc.jar
 ```
 
 5. Create a user that will be used when running telegram-irc:
 ```
-# useradd -m telegramirc
-# chown -R telegramirc:telegramirc /opt/telegram-irc
+# useradd -r telegramirc
+# chown -R telegramirc:telegramirc /etc/telegram-irc
 ```
 
 6. Create your Telegram bot and edit the default config using the [configuration guide](https://github.com/stevesoltys/telegram-irc/wiki/Configuration):
 ```
-# mkdir -p /home/telegramirc/.config/telegram-irc
-# cp deploy/config.example.json /home/telegramirc/.config/telegram-irc/config.json
-# $EDITOR /home/telegramirc/.config/telegram-irc/config.json
-# chown -R telegramirc:telegramirc /home/telegramirc/.config/telegram-irc
+# mkdir /etc/telegram-irc
+# cp deploy/config.example.json /etc/telegram-irc
+# $EDITOR /etc/telegram-irc/config.json
+# chown -R telegramirc:telegramirc /etc/telegram-irc
 ```
 
 7. Install the systemd service and ensure the settings are correct for your environment:
