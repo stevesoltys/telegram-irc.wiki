@@ -12,9 +12,10 @@ An example configuration file can be found [here](https://github.com/stevesoltys
 ### IRC
 ```json
 "irc": {
-  "address": "127.0.0.1",
-  "port": 6667,
+  "address": "irc.stevesoltys.com",
+  "port": 6697,
   "password": "irc_server_password",
+  "ssl": true,
 
   "operator_nick": "TelegramIRC"
 }
@@ -24,6 +25,7 @@ The options are fairly straightforward:
 * The `address` entry is the hostname for the IRC server.
 * The `port` entry is the port number for the IRC server. This is optional and defaults to `6667`.
 * The `password` entry is the password for the IRC server. This is optional and defaults to `null`.
+* The `ssl` entry is a flag indicating whether or not bots should connect to the IRC server using SSL. This is optional and defaults to `false`.
 * The `operator_nick` entry is the nick of the telegram-irc operator bot. This bot is utilized to ensure messages are only relayed once in group chats, and therefore will need to be in every relay channel. This is optional and defaults to `TelegramIRC`.
 
 #### Note
