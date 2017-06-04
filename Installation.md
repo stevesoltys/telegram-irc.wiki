@@ -17,7 +17,7 @@ The guide below was tested on a Debian based Linux distribution. Installation on
 
 4. Copy the built application JAR to the installation path of your choosing: 
 ```
-# cp build/libs/telegram-irc-0.1.0.jar /usr/share/java/telegram-irc.jar
+# cp build/libs/telegram-irc-VERSION.jar /usr/share/java/telegram-irc.jar
 ```
 
 5. Create a user that will be used when running telegram-irc:
