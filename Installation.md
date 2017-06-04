@@ -23,7 +23,6 @@ The guide below was tested on a Debian based Linux distribution. Installation on
 5. Create a user that will be used when running telegram-irc:
 ```
 # useradd -r telegramirc
-# chown -R telegramirc:telegramirc /etc/telegram-irc
 ```
 
 6. Create your Telegram bot and edit the default config using the [configuration guide](https://github.com/stevesoltys/telegram-irc/wiki/Configuration):
