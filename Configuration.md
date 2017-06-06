@@ -1,7 +1,7 @@
 By default, telegram-irc will look for a JSON configuration file in the home directory of the user running the 
 application: ```$HOME/.config/telegram-irc/config.json```.
 
-It can also be configured to the location of your choosing by supplying the path as the first command-line argument:
+It can also be configured to a location of your choice by supplying the path as the first command-line argument:
 
 ```
 java -jar telegram-irc.jar /path/to/config.json
