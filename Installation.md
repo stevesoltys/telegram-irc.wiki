@@ -20,7 +20,7 @@ The guide below was tested on a Debian based Linux distribution. Installation on
 # cp build/libs/telegram-irc-VERSION.jar /usr/share/java/telegram-irc.jar
 ```
 
-5. Create a user that will be used when running telegram-irc:
+5. Create a system user that will be utilized when running telegram-irc:
 ```
 # useradd -r telegramirc
 ```
