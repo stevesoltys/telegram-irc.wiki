@@ -30,12 +30,15 @@ For the IRC server:
 * The `password` entry is the password for the IRC server. This is optional and defaults to `null`.
 * The `ssl` entry is a flag indicating whether or not bots should connect to the IRC server using SSL. This is optional and defaults to `false`.
 
-For the operator bot:
-* The `operator_nick` entry is the nick of the telegram-irc operator bot. This bot is utilized to ensure messages are only relayed once in group chats, and therefore will need to be in every relay channel. This is optional and defaults to `TelegramIRC`.
-* The `operator_password` entry is the password that should be used when issuing the `OPER <nick> <password>` command for the telegram-irc operator bot. This is optional and defaults to `null`.
-
 ##### Notes
 * Be sure that the IRCd you are connecting to is configured to allow a large number of connections from a single address.
+
+For the operator bot:
+* The `operator_nick` entry is the nick of the telegram-irc operator bot. It is also the password that will be used for authenticating the telegram-irc operator bot as an IRC operator. This is optional and defaults to `TelegramIRC`.
+* The `operator_password` entry is the password that will be used for authenticating the telegram-irc operator bot as an IRC operator. This is optional and defaults to `null`.
+
+##### Notes
+* The operator bot is utilized to ensure messages are only relayed once in group chats, and therefore will need to be in every relay channel.
 * If you want the operator bot to be capable of features like kicking removed users or pinning messages in the topic, you will need to configure an IRC operator entry in your IRCd configuration. Then you can set `operator_nick` and `operator_password` to be the credentials of that entry.
 
 ### Telegram
