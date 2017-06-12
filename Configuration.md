@@ -34,7 +34,7 @@ For the IRC server:
 * Be sure that the IRCd you are connecting to is configured to allow a large number of connections from a single address.
 
 For the operator bot:
-* The `operator_nick` entry is the nick of the telegram-irc operator bot. It is also the password that will be used for authenticating the telegram-irc operator bot as an IRC operator. This is optional and defaults to `TelegramIRC`.
+* The `operator_nick` entry is the nick of the telegram-irc operator bot. It is also the username that will be used for authenticating the telegram-irc operator bot as an IRC operator. This is optional and defaults to `TelegramIRC`.
 * The `operator_password` entry is the password that will be used for authenticating the telegram-irc operator bot as an IRC operator. This is optional and defaults to `null`.
 
 ##### Notes
