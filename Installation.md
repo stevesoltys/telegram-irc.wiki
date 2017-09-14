@@ -1,4 +1,4 @@
-The guide below was tested on a Debian based Linux distribution. Installation on other operating systems may be slightly different.
+The guide below was tested on a Debian based Linux distribution.
 
 ### Requirements
 * JDK 1.8
