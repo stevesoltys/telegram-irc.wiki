@@ -1,4 +1,4 @@
-telegram-irc uses [Spring Boot Externalized Configuration](https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html).
+For configuration, telegram-irc uses [Spring Boot Externalized Configuration](https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html).
 
 It can also be configured to a location of your choice by supplying the path as a command-line argument:
 
