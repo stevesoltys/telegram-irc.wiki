@@ -69,5 +69,5 @@ For a `channel` entry:
 * For example, if the operator bot is in `#-1001071879676`, the key for your entry would be `-1001071879676` and the value could be `my_chat_channel`. After restarting telegram-irc with the new configuration entry, the group chat should be mapped to `#my_chat_channel` on IRC.
 
 For decoders:
-* The image decoder can currently be one of two options: `default` or `imgur`. The `default` selection will just relay `(Photo)` when someone sends a photo on Telegram.
+* The image decoder can currently be one of two options: `default` or `imgur`. The `default` selection will just relay "(Photo)" when someone sends a photo on Telegram.
 * The `decoders` entry will eventually contain more than just the Imgur configuration. The configuration shown in the example is enabled by default, so Imgur support should worked right out of the box with the provided API key.
