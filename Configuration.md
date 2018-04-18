@@ -70,4 +70,4 @@ For a `channel` entry:
 
 For decoders:
 * The image decoder can currently be one of two options: `default` or `imgur`. The `default` selection will just relay "(Photo)" when someone sends a photo on Telegram.
-* The `decoders` entry will eventually contain more than just the Imgur configuration. The configuration shown in the example is enabled by default, so Imgur support should worked right out of the box with the provided API key.
+* The `decoders` entry will eventually contain more than just the Imgur configuration. The configuration shown in the example is enabled by default, so Imgur support should work right out of the box with the provided API key.
