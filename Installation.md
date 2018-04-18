@@ -28,8 +28,8 @@ The guide below was tested on a Debian based Linux distribution.
 6. Create your Telegram bot and edit the default config using the [configuration guide](https://github.com/stevesoltys/telegram-irc/wiki/Configuration):
 ```
 # mkdir /etc/telegram-irc
-# cp deploy/config.example.json /etc/telegram-irc
-# $EDITOR /etc/telegram-irc/config.json
+# cp deploy/config.example.yml /etc/telegram-irc/config.yml
+# $EDITOR /etc/telegram-irc/config.yml
 # chown -R telegramirc:telegramirc /etc/telegram-irc
 ```
 
